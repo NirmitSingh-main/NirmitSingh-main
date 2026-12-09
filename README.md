@@ -66,30 +66,6 @@ I enjoy taking complex mathematical and theoretical ideas—spectral transforms,
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=NirmitSingh-main&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=67e8f9&text_color=c9d1d9&cache_bust=1" height="175" alt="GitHub Stats" />&nbsp;&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NirmitSingh-main&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=67e8f9&text_color=c9d1d9&cache_bust=1" height="175" alt="Top Languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=NirmitSingh-main&theme=tokyonight-duo&hide_border=true&background=0d1117&ring=a78bfa&fire=f472b6&currStreakLabel=67e8f9&sideLabels=67e8f9&dates=8b949e&stroke=a78bfa30&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NirmitSingh-main&bg_color=0d1117&color=67e8f9&line=a78bfa&point=f472b6&area=true&area_color=a78bfa&hide_border=true&radius=6" alt="Contribution Graph" />
-
-</div>
-
----
-
 ## Featured Projects
 
 ### 1. [`SYNAPS`](https://github.com/NirmitSingh-main/SYNAPS) — Automated Signal Intelligence & Parameter Extraction
@@ -155,56 +131,38 @@ I enjoy taking complex mathematical and theoretical ideas—spectral transforms,
 
 ---
 
-## ⬡ Tech · Mastered
+## Technical Toolkit
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,r,mysql&perline=6" alt="Languages" />
-
-<br/><br/>
-
-**ML / Data Science**
-
-<img src="https://skillicons.dev/icons?i=sklearn,opencv,pytorch,tensorflow&perline=4" alt="ML Frameworks" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />&nbsp;
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />&nbsp;
-<img src="https://img.shields.io/badge/Librosa-a78bfa?style=for-the-badge&logo=python&logoColor=white" alt="Librosa" />&nbsp;
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-
-<br/><br/>
-
-**Web & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,express&perline=4" alt="Web Technologies" />
-
-<br/><br/>
-
-**Databases & Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,linux,git,matlab&perline=6" alt="Tools" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SystemVerilog-161b22?style=for-the-badge&logo=verilog&logoColor=67e8f9&labelColor=161b22" alt="SystemVerilog" />&nbsp;
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-
-</div>
+| Domain | Verified Tools & Frameworks |
+| :--- | :--- |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `C++` · `Java` · `SQL / PLpgSQL` · `R` · `SystemVerilog / Verilog` · `MATLAB` |
+| **Machine Learning & Vision** | `PyTorch` · `scikit-learn` · `TensorFlow` · `OpenCV` · `Librosa` · `XGBoost` |
+| **Scientific Computing & DSP** | `NumPy` · `SciPy` · `Pandas` · `Matplotlib` · `PyWavelets` · `.IQ / .WAV Signal Processing` |
+| **Quantum Computing** *(Exploring)* | `PennyLane` · `Qiskit` |
+| **Web, APIs & Interfaces** | `FastAPI` · `Uvicorn` · `React` · `Node.js` · `Express` · `SQLAlchemy` · `Streamlit` · `Chart.js` |
+| **Systems, HPC & Tooling** | `CUDA PyTorch Workflows` · `Docker` · `Linux` · `Git` · `pytest` · `MySQL` · `MongoDB` · `ESP32` |
 
 ---
 
+## GitHub Activity
+
 <div align="center">
-<i>✦ built with curiosity · powered by stardust ✦</i>
+  <img src="assets/activity-telemetry.svg" width="100%" alt="Verified GitHub activity snapshot (Dec 2025 to Dec 2026): 350 contributions across 101 active days and non-fork codebase language breakdown" />
 </div>
 
-<!-- 
-TROUBLESHOOTING TIPS:
-- If stats cards don't load, increment the cache_bust parameter (e.g., cache_bust=2, cache_bust=3)
-- Stats APIs used: github-readme-stats.vercel.app, streak-stats.demolab.com
-- These services may have rate limits or temporary outages
-- GitHub caches README images, so changes may take a few minutes to appear
--->
+- **Live Telemetry:** Scroll down to GitHub's native contribution calendar on [`github.com/NirmitSingh-main`](https://github.com/NirmitSingh-main) for real-time daily commit and PR activity.
+- **Snapshot Note:** The chart above is generated locally from verified public profile metrics (`350` contributions across `101` active days from Dec 2025 to Dec 2026; `1.65 MB` across original non-fork repositories) with zero external stats API dependencies.
+
+---
+
+## Contact
+
+- **GitHub:** [`github.com/NirmitSingh-main`](https://github.com/NirmitSingh-main)
+- **LinkedIn:** [`linkedin.com/in/nirmitsingh25`](https://www.linkedin.com/in/nirmitsingh25)
+- **Email:** [`singhnirmit25@gmail.com`](mailto:singhnirmit25@gmail.com)
+
+<div align="center">
+
+*Driven by mathematical curiosity, grounded in systems engineering.*
+
+</div>
