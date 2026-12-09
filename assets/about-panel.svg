@@ -18,7 +18,7 @@
   <line x1="22" y1="38" x2="878" y2="38" stroke="#1A2230" stroke-width="1"/>
 
   <text x="24" y="62" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600">
-    B.Tech Computer Science Engineering @ VIT-AP University (2024&#x2013;2028)  ·  AI/ML Lead, SEDS VIT-AP
+    B.Tech Computer Science Engineering @ VIT-AP University (2024&#x2013;2028)
   </text>
   <text x="24" y="84" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">
     Third-year undergraduate focused on AI-driven scientific discovery, quantum machine learning, physics-informed
@@ -31,12 +31,12 @@
     <rect x="0" y="0" width="276" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
     <text x="14" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">EDUCATION</text>
     <text x="14" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">B.Tech CSE · VIT-AP University</text>
-    <text x="14" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">CGPA: 8.73 / 10.0  ·  Lucknow / AP</text>
+    <text x="14" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Lucknow / Amravati, India</text>
     <text x="14" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">Coursework: DL · ML · CV · NLP</text>
 
     <rect x="292" y="0" width="276" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="306" y="20" fill="#F5B95E" font-family="Consolas, monospace" font-size="10" font-weight="700">LEADERSHIP &amp; FOCUS</text>
-    <text x="306" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">AI/ML Lead · SEDS VIT-AP</text>
+    <text x="306" y="20" fill="#F5B95E" font-family="Consolas, monospace" font-size="10" font-weight="700">RESEARCH &amp; FOCUS</text>
+    <text x="306" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">AI/ML &amp; Computer Vision</text>
     <text x="306" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Quantum ML &amp; Scientific Computing</text>
     <text x="306" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">XENON-QAI · SYNAPS · CONFLUX-</text>
 
