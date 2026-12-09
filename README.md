@@ -65,9 +65,9 @@
   <a href="https://github.com/NirmitSingh-main/SYNAPS">
     <img src="assets/projects/synaps.svg" width="100%" alt="SYNAPS — Automated IQ and WAV Signal Intelligence pipeline" />
   </a>
-  <h4><a href="https://github.com/NirmitSingh-main/SYNAPS">SYNAPS</a> &middot; <sub>Signal Intelligence &amp; DSP</sub></h4>
-  <p>Automated end-to-end analysis of RF <code>.IQ</code> and acoustic <code>.WAV</code> captures with DSP parameter extraction, PyTorch inference, fusion modules, FastAPI services, and a TypeScript UI.</p>
-  <p><b>Stack:</b> <code>Python</code> &middot; <code>PyTorch (CUDA)</code> &middot; <code>SciPy</code> &middot; <code>NumPy</code> &middot; <code>FastAPI</code> &middot; <code>TypeScript</code> &middot; <code>PLpgSQL</code></p>
+  <h4><a href="https://github.com/NirmitSingh-main/SYNAPS">SYNAPS</a> &middot; <sub>Signal Intelligence &amp; Analysis</sub></h4>
+  <p>Automated <code>.IQ</code> and <code>.WAV</code> DSP pipeline for FFT/PSD, SNR estimation, carrier frequency offset, and constellation analysis, paired with a PyTorch Transformer classifier (<code>BPSK</code>, <code>QPSK</code>, <code>FSK</code>, <code>16-QAM</code>), demodulation, and FastAPI–React UI. <i>(Cleared SIH college internal round as Team Lead.)</i></p>
+  <p><b>Stack:</b> <code>Python</code> &middot; <code>PyTorch</code> &middot; <code>Transformers</code> &middot; <code>NumPy</code> &middot; <code>SciPy</code> &middot; <code>FastAPI</code> &middot; <code>React</code></p>
   <p><a href="https://github.com/NirmitSingh-main/SYNAPS">github.com/NirmitSingh-main/SYNAPS &rarr;</a> &nbsp;<sub>(4 forks)</sub></p>
 </td>
 <td width="50%" valign="top">
@@ -75,9 +75,9 @@
     <img src="assets/projects/conflux.svg" width="100%" alt="CONFLUX- — Multimodal AI for Real-Time Space Mission Intelligence" />
   </a>
   <h4><a href="https://github.com/NirmitSingh-main/CONFLUX-">CONFLUX-</a> &middot; <sub>Multimodal Space Mission AI</sub></h4>
-  <p>Fuses five sensing modalities—spacecraft telemetry (Isolation Forest), infrared imagery (OpenCV), wavefront signals (<code>PyWavelets</code>), orbital conjunction geometry, and space weather—with a mission RAG pipeline and React 3D globe console.</p>
-  <p><b>Stack:</b> <code>Python</code> &middot; <code>TypeScript</code> &middot; <code>FastAPI</code> &middot; <code>scikit-learn</code> &middot; <code>PyWavelets</code> &middot; <code>OpenCV</code> &middot; <code>React</code></p>
-  <p><a href="https://github.com/NirmitSingh-main/CONFLUX-">github.com/NirmitSingh-main/CONFLUX- &rarr;</a> &nbsp;<sub>(Built with IBM Bob)</sub></p>
+  <p>Fuses five space modalities—telemetry anomaly detection, infrared imagery, wavelet wavefront signals, physics-based orbital risk analysis, and space weather—with a local offline RAG pipeline and mission knowledge base.</p>
+  <p><b>Stack:</b> <code>Python</code> &middot; <code>FastAPI</code> &middot; <code>React</code> &middot; <code>PyTorch</code> &middot; <code>scikit-learn</code> &middot; <code>OpenCV</code> &middot; <code>PyWavelets</code> &middot; <code>SQLAlchemy</code></p>
+  <p><a href="https://github.com/NirmitSingh-main/CONFLUX-">github.com/NirmitSingh-main/CONFLUX- &rarr;</a></p>
 </td>
 </tr>
 <tr>
@@ -86,17 +86,17 @@
     <img src="assets/projects/iqoo.svg" width="100%" alt="IQOO-hackathon — iQOO Wellness AI Engine for Android 15" />
   </a>
   <h4><a href="https://github.com/NirmitSingh-main/IQOO-hackathon">IQOO-hackathon</a> &middot; <sub>On-Device Camera AI</sub></h4>
-  <p>Android 15 (Kotlin + CameraX) perception engine running 100% on-device with TensorFlow Lite and ONNX models for food nutrition recognition, Room/SQLite portion retrieval, and 5-exercise geometric pose correction.</p>
-  <p><b>Stack:</b> <code>Kotlin</code> &middot; <code>Android 15</code> &middot; <code>CameraX</code> &middot; <code>TensorFlow Lite</code> &middot; <code>ONNX</code> &middot; <code>Room SQLite</code></p>
+  <p>Android 15 (Kotlin + CameraX) perception engine running 100% on-device with TensorFlow Lite, ONNX Runtime, and ML Kit Pose Detection for food recognition, Room/SQLite portion retrieval, joint-angle posture analysis, and repetition counting.</p>
+  <p><b>Stack:</b> <code>Kotlin</code> &middot; <code>Android SDK</code> &middot; <code>CameraX</code> &middot; <code>TensorFlow Lite</code> &middot; <code>ONNX Runtime</code> &middot; <code>ML Kit</code> &middot; <code>SQLite</code></p>
   <p><a href="https://github.com/NirmitSingh-main/IQOO-hackathon">github.com/NirmitSingh-main/IQOO-hackathon &rarr;</a></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/NirmitSingh-main/AstroG">
-    <img src="assets/projects/astrog.svg" width="100%" alt="AstroG — AstroGuard Near-Earth Asteroid and Detection Tracker" />
+    <img src="assets/projects/astrog.svg" width="100%" alt="AstroG — AstroGuard Near-Earth Object Detection and Orbital Tracker" />
   </a>
-  <h4><a href="https://github.com/NirmitSingh-main/AstroG">AstroG</a> &middot; <sub>AstroGuard Space Tracker</sub></h4>
-  <p>FastAPI + OpenCV web application serving cached NASA asteroid feeds (<code>/asteroids</code>), detection routing, and an interactive space object tracker interface.</p>
-  <p><b>Stack:</b> <code>Python</code> &middot; <code>FastAPI</code> &middot; <code>Uvicorn</code> &middot; <code>OpenCV</code> &middot; <code>NumPy</code> &middot; <code>JavaScript</code></p>
+  <h4><a href="https://github.com/NirmitSingh-main/AstroG">AstroG (AstroGuard)</a> &middot; <sub>NEO Detection &amp; Orbit Sim</sub></h4>
+  <p>OpenCV-based near-Earth object (NEO) motion detection and inter-frame velocity estimation integrated with NASA's NEO API and 2D HTML5 Canvas orbital visualizations. <i>(2nd Place — Andhra Pradesh SpaceTech Summit Ideathon.)</i></p>
+  <p><b>Stack:</b> <code>OpenCV</code> &middot; <code>Python</code> &middot; <code>FastAPI</code> &middot; <code>JavaScript</code> &middot; <code>HTML5 Canvas</code> &middot; <code>NASA NEO API</code></p>
   <p><a href="https://github.com/NirmitSingh-main/AstroG">github.com/NirmitSingh-main/AstroG &rarr;</a></p>
 </td>
 </tr>
@@ -106,9 +106,14 @@
 
 <table>
 <tr>
-<th align="left">More Projects &amp; Research</th>
-<th align="left">Domain &amp; Status</th>
+<th align="left">Ongoing Research &amp; Additional Work</th>
+<th align="left">Domain &amp; Highlights</th>
 <th align="left">Core Technologies</th>
+</tr>
+<tr>
+<td><b>XENON-QAI</b> <sub>(Ongoing Research)</sub></td>
+<td>Quantum AI for Dark Matter Detection: S1/S2 waveforms, 248-channel PMT patterns &amp; PennyLane QNNs; <b>87.06% ROC-AUC</b> multimodal CNN across up to 22,099 HDF5 events</td>
+<td><code>Python</code> &middot; <code>PyTorch</code> &middot; <code>PennyLane</code> &middot; <code>scikit-learn</code> &middot; <code>XGBoost</code> &middot; <code>SciPy</code></td>
 </tr>
 <tr>
 <td><a href="https://github.com/NirmitSingh-main/audio-deepfake-detection"><b>audio-deepfake-detection</b></a></td>
