@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 224" width="680" height="224" role="img" aria-label="Research Profile Dossier: Nirmit Singh, B.Tech CSE at VIT-AP University">
+  <defs>
+    <linearGradient id="abBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B18"/>
+      <stop offset="100%" stop-color="#0D1326"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="678" height="222" rx="12" fill="url(#abBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <g><circle cx="565.1" cy="208.7" r="1.5" fill="#C4B5FD" fill-opacity="0.84"/>
+    <circle cx="539.3" cy="12.6" r="0.6" fill="#E6EDF3" fill-opacity="0.25"/></g>
+  
+  <path d="M 8 18 L 8 8 L 18 8" fill="none" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.7"/>
+  <path d="M 662 8 L 672 8 L 672 18" fill="none" stroke="#A78BFA" stroke-width="1.3" stroke-opacity="0.7"/>
+  <path d="M 8 206 L 8 216 L 18 216" fill="none" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.55"/>
+  <path d="M 662 216 L 672 216 L 672 206" fill="none" stroke="#A78BFA" stroke-width="1.3" stroke-opacity="0.55"/>
+
+  <!-- Top header strip -->
+  <text x="22" y="28" fill="#22D3EE" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">RESEARCHER DOSSIER  //  SYSTEM OVERVIEW</text>
+  <text x="658" y="28" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="10">ID: NIRMIT-CSE-01</text>
+  <line x1="20" y1="38" x2="660" y2="38" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Narrative summary -->
+  <text x="22" y="62" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600">
+    B.Tech Computer Science Engineering @ VIT-AP University
+  </text>
+  <text x="22" y="84" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.2">
+    Exploring the intersection of artificial intelligence, quantum computing, physics-informed
+  </text>
+  <text x="22" y="101" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.2">
+    modeling, and high-performance computing &#x2014; turning theoretical concepts into practical code.
+  </text>
+
+  <!-- Telemetry sub-boxes -->
+  <g transform="translate(22, 120)">
+    <rect x="0" y="0" width="204" height="82" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+    <text x="12" y="20" fill="#38BDF8" font-family="Consolas, monospace" font-size="10" font-weight="700">PRIMARY FOCUS</text>
+    <text x="12" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">AI/ML &amp; Computer Vision</text>
+    <text x="12" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Quantum ML &amp; DSP</text>
+    <text x="12" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">CUDA · PyTorch · Qiskit</text>
+
+    <rect x="216" y="0" width="204" height="82" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+    <text x="228" y="20" fill="#A78BFA" font-family="Consolas, monospace" font-size="10" font-weight="700">ENGINEERING STYLE</text>
+    <text x="228" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Research-to-Production</text>
+    <text x="228" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Modular APIs &amp; Simulation</text>
+    <text x="228" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">FastAPI · TypeScript · pytest</text>
+
+    <rect x="432" y="0" width="204" height="82" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+    <text x="444" y="20" fill="#22D3EE" font-family="Consolas, monospace" font-size="10" font-weight="700">OPEN SOURCE &amp; BASE</text>
+    <text x="444" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">VIT-AP · Lucknow / AP, IN</text>
+    <text x="444" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">19 Public Repositories</text>
+    <text x="444" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">Active Builder &amp; Explorer</text>
+  </g>
+</svg>
