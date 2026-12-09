@@ -34,5 +34,5 @@
     </text>
     <rect x="18" y="218" width="404" height="24" rx="6" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
     <text x="30" y="234" fill="#FDE68A" font-family="Consolas, monospace" font-size="10">
-      PyTorch  ·  scikit-learn  ·  OpenCV  ·  Librosa  ·  XGBoost
+      PyTorch  ·  scikit-learn  ·  OpenCV  ·  YOLO  ·  LangChain
     </text></svg>

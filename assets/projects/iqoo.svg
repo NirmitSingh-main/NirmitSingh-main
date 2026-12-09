@@ -45,8 +45,8 @@
     <rect x="114" y="27" width="96" height="22" rx="4" fill="#0B101B" stroke="#F5B95E" stroke-opacity="0.5"/>
     <text x="162" y="41" text-anchor="middle" fill="#FDE68A" font-family="Consolas, monospace" font-size="8.5">Food Vision</text>
     <rect x="12" y="55" width="94" height="22" rx="4" fill="#0B101B" stroke="#F5B95E" stroke-opacity="0.45"/>
-    <text x="59" y="69" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="8.5">Room Local RAG</text>
+    <text x="59" y="69" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="8.5">Room SQLite</text>
     <rect x="114" y="55" width="96" height="22" rx="4" fill="#0B101B" stroke="#7DD3FC" stroke-opacity="0.45"/>
-    <text x="162" y="69" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="8.5">5-Exercise Pose</text>
+    <text x="162" y="69" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="8.5">ML Kit Pose</text>
   </g>
 </svg>

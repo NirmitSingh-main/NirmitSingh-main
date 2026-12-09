@@ -26,7 +26,7 @@
   </g>
   <g>
     <rect x="152" y="66" width="268" height="84" rx="7" fill="#070B12" stroke="#1A2230"/>
-    <text x="164" y="79" fill="#64748B" font-family="Consolas, monospace" font-size="8.5">DSP SPECTRAL EXTRACTION + PYTORCH INFERENCE</text>
+    <text x="164" y="79" fill="#64748B" font-family="Consolas, monospace" font-size="8.5">FFT/PSD · BPSK / QPSK / FSK / 16-QAM</text>
     <rect x="166" y="130" width="11" height="12" rx="2" fill="#1E293B" fill-opacity="0.88"/><rect x="183" y="124" width="11" height="18" rx="2" fill="#1E293B" fill-opacity="0.88"/><rect x="200" y="127" width="11" height="15" rx="2" fill="#1E293B" fill-opacity="0.88"/><rect x="217" y="113" width="11" height="29" rx="2" fill="#7DD3FC" fill-opacity="0.88"/><rect x="234" y="98" width="11" height="44" rx="2" fill="#F5B95E" fill-opacity="0.88"/><rect x="251" y="90" width="11" height="52" rx="2" fill="#F5B95E" fill-opacity="0.88"/><rect x="268" y="95" width="11" height="47" rx="2" fill="#F5B95E" fill-opacity="0.88"/><rect x="285" y="108" width="11" height="34" rx="2" fill="#7DD3FC" fill-opacity="0.88"/><rect x="302" y="122" width="11" height="20" rx="2" fill="#1E293B" fill-opacity="0.88"/><rect x="319" y="117" width="11" height="25" rx="2" fill="#7DD3FC" fill-opacity="0.88"/><rect x="336" y="102" width="11" height="40" rx="2" fill="#F5B95E" fill-opacity="0.88"/><rect x="353" y="114" width="11" height="28" rx="2" fill="#7DD3FC" fill-opacity="0.88"/><rect x="370" y="127" width="11" height="15" rx="2" fill="#1E293B" fill-opacity="0.88"/><rect x="387" y="130" width="11" height="12" rx="2" fill="#1E293B" fill-opacity="0.88"/>
   </g>
 </svg>

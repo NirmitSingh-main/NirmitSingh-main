@@ -18,32 +18,32 @@
   <line x1="20" y1="38" x2="660" y2="38" stroke="#1A2230" stroke-width="1"/>
 
   <text x="22" y="62" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600">
-    B.Tech Computer Science Engineering @ VIT-AP University
+    B.Tech CSE @ VIT-AP University (2024&#x2013;2028)  ·  AI/ML Lead, SEDS VIT-AP
   </text>
   <text x="22" y="84" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.2">
-    Interested in AI/ML, quantum computing, physics, and high-performance computing &#x2014;
+    Undergraduate focused on AI-driven scientific discovery, quantum machine learning,
   </text>
   <text x="22" y="101" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.2">
-    understanding complex theory and building practical, open-source engineering systems.
+    physics-informed modeling, and scalable computation &#x2014; Lucknow / Amravati, IN.
   </text>
 
   <g transform="translate(22, 120)">
     <rect x="0" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="12" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">INTERESTS</text>
-    <text x="12" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">AI/ML &amp; Computer Vision</text>
-    <text x="12" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Quantum ML &amp; Physics</text>
-    <text x="12" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">CUDA · PyTorch · Qiskit</text>
+    <text x="12" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">EDUCATION</text>
+    <text x="12" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">B.Tech CSE · VIT-AP</text>
+    <text x="12" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">CGPA: 8.73 / 10.0</text>
+    <text x="12" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">DL · ML · CV · NLP</text>
 
     <rect x="216" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="228" y="20" fill="#F5B95E" font-family="Consolas, monospace" font-size="10" font-weight="700">WHAT I BUILD</text>
-    <text x="228" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Signal &amp; Vision Pipelines</text>
-    <text x="228" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Scientific Tools &amp; APIs</text>
-    <text x="228" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">FastAPI · TypeScript · Kotlin</text>
+    <text x="228" y="20" fill="#F5B95E" font-family="Consolas, monospace" font-size="10" font-weight="700">LEADERSHIP &amp; FOCUS</text>
+    <text x="228" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">AI/ML Lead · SEDS VIT-AP</text>
+    <text x="228" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Quantum ML &amp; Scientific AI</text>
+    <text x="228" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">XENON-QAI · SYNAPS · CONFLUX</text>
 
     <rect x="432" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="444" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">EDUCATION &amp; BASE</text>
-    <text x="444" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">VIT-AP University</text>
-    <text x="444" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Lucknow / Amravati, IN</text>
-    <text x="444" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">19 Public Repositories</text>
+    <text x="444" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">RECOGNITION</text>
+    <text x="444" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">2nd · AP SpaceTech Ideathon</text>
+    <text x="444" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">SIH Internal Round (Lead)</text>
+    <text x="444" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">ISRO · AWS · IBM SkillsBuild</text>
   </g>
 </svg>
