@@ -90,46 +90,68 @@ I enjoy taking complex mathematical and theoretical ideas—spectral transforms,
 
 ---
 
-## 🚀 Top Repositories
+## Featured Projects
+
+### 1. [`SYNAPS`](https://github.com/NirmitSingh-main/SYNAPS) — Automated Signal Intelligence & Parameter Extraction
+> **Problem:** Raw RF in-phase/quadrature (`.IQ`) and acoustic (`.WAV`) captures require multi-stage DSP transformation before ML models can reliably extract modulation and signal parameters.
+
+- **Architecture & Engineering:** End-to-end signal processing and inference stack spanning `dsp/`, `signal_processing/`, `ai/`, `fusion/`, `backend/` (FastAPI/Uvicorn), `frontend/` (TypeScript), and `tests/` (`pytest`, `httpx`).
+- **Key Technologies:** `Python` · `PyTorch` *(CUDA-ready)* · `SciPy` · `NumPy` · `Pandas` · `FastAPI` · `TypeScript` · `PLpgSQL`
+- **Repository:** [`github.com/NirmitSingh-main/SYNAPS`](https://github.com/NirmitSingh-main/SYNAPS) *(4 forks)*
 
 <div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-<a href="https://github.com/NirmitSingh-main/audio-deepfake-detection">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=NirmitSingh-main&repo=audio-deepfake-detection&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=67e8f9&icon_color=a78bfa&text_color=c9d1d9&cache_bust=1" alt="audio-deepfake-detection" />
-</a>
-
-</td>
-<td width="50%">
-
-<a href="https://github.com/NirmitSingh-main/AstroG">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=NirmitSingh-main&repo=AstroG&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=67e8f9&text_color=c9d1d9&cache_bust=1" alt="AstroG" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-<a href="https://github.com/NirmitSingh-main/SmartVeriRank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=NirmitSingh-main&repo=SmartVeriRank&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=fbbf24&icon_color=a78bfa&text_color=c9d1d9&cache_bust=1" alt="SmartVeriRank" />
-</a>
-
-</td>
-<td width="50%">
-
-<a href="https://github.com/NirmitSingh-main/ai-renewable-grid">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=NirmitSingh-main&repo=ai-renewable-grid&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=67e8f9&text_color=c9d1d9&cache_bust=1" alt="ai-renewable-grid" />
-</a>
-
-</td>
-</tr>
-</table>
-
+  <img src="assets/projects/synaps.svg" width="100%" alt="SYNAPS pipeline: IQ and WAV signals through SciPy/NumPy DSP extraction, PyTorch inference and fusion, and FastAPI/TypeScript interface" />
 </div>
+
+---
+
+### 2. [`CONFLUX-`](https://github.com/NirmitSingh-main/CONFLUX-) — Multimodal AI for Real-Time Space Mission Intelligence
+> **Problem:** Subtle anomalies during spacecraft operations often span multiple isolated subsystems—telemetry drift, thermal hotspots, optical degradation, orbital proximity, and space weather—rather than crossing a single threshold.
+
+- **Architecture & Engineering:** Deterministic multimodal fusion engine combining Isolation Forest telemetry anomaly detection, OpenCV infrared hotspot analysis, `PyWavelets` multi-scale wavefront decomposition, linear closest-approach orbital conjunction geometry, and a `pypdf` mission-knowledge RAG pipeline backed by SQLAlchemy/FastAPI and a React/TypeScript/COBE 3D globe UI. *(Developed with assistance from IBM Bob.)*
+- **Key Technologies:** `Python` · `TypeScript` · `FastAPI` · `scikit-learn` · `PyWavelets` · `OpenCV` · `SQLAlchemy` · `React` · `Tailwind CSS`
+- **Repository:** [`github.com/NirmitSingh-main/CONFLUX-`](https://github.com/NirmitSingh-main/CONFLUX-)
+
+<div align="center">
+  <img src="assets/projects/conflux.svg" width="100%" alt="CONFLUX architecture: 5 space sensing modalities into Isolation Forest, OpenCV, and PyWavelets engines, deterministic fusion with RAG, and React 3D decision console" />
+</div>
+
+---
+
+### 3. [`audio-deepfake-detection`](https://github.com/NirmitSingh-main/audio-deepfake-detection) — MFCC Acoustic Spoofing Classifier
+> **Problem:** Distinguishing synthetic or manipulated speech from bonafide human speech requires extracting perceptually grounded spectral features and systematically benchmarking classical and neural classifiers.
+
+- **Architecture & Engineering:** Extracts MFCC features with `librosa` on the **ASVspoof 2019 Logical Access (LA)** benchmark, benchmarks SVM, Random Forest, Logistic Regression, Gaussian Naive Bayes, Gradient Boosting, ANN, and XGBoost via `config.yaml` pipelines, and exposes inference through a FastAPI backend.
+- **Key Technologies:** `Python` · `Librosa` · `scikit-learn` · `NumPy` · `Pandas` · `FastAPI` · `Jupyter Notebook`
+- **Repository:** [`github.com/NirmitSingh-main/audio-deepfake-detection`](https://github.com/NirmitSingh-main/audio-deepfake-detection)
+
+<div align="center">
+  <img src="assets/projects/deepfake.svg" width="100%" alt="Audio Deepfake Detection workflow: ASVspoof 2019 LA dataset to Librosa MFCC extraction, multi-classifier comparison, and FastAPI inference" />
+</div>
+
+---
+
+### 4. [`ai-renewable-grid`](https://github.com/NirmitSingh-main/ai-renewable-grid) — Solar Smart Grid Digital Twin & Optimizer
+> **Problem:** Integrating intermittent solar generation into city-scale electricity demand requires short-horizon generation forecasting paired with real-time load allocation simulation.
+
+- **Architecture & Engineering:** Built for the Energy Conservation Week Hackathon; pairs a `RandomForestRegressor` solar generation endpoint (`POST /predict-solar` using irradiation, ambient, and module temperature) with demand simulation, energy distribution optimization, and a Chart.js control dashboard.
+- **Key Technologies:** `Python` · `scikit-learn` · `FastAPI` · `Uvicorn` · `Pandas` · `NumPy` · `JavaScript` · `Chart.js`
+- **Repository:** [`github.com/NirmitSingh-main/ai-renewable-grid`](https://github.com/NirmitSingh-main/ai-renewable-grid) *(2 forks)*
+
+<div align="center">
+  <img src="assets/projects/grid.svg" width="100%" alt="AI Renewable Smart Grid architecture: weather inputs to RandomForestRegressor forecast, demand and dispatch optimizer, and FastAPI Chart.js digital twin" />
+</div>
+
+---
+
+### Collaborative Projects, Early-Stage Research & Explored Codebases
+
+| Repository | Scope & Status | Problem / Domain | Key Technologies |
+| :--- | :--- | :--- | :--- |
+| [`SmartVeriRank`](https://github.com/NirmitSingh-main/SmartVeriRank) | Collaborative (Fork) | Parses RTL simulation logs, extracts structured error events, and ranks hardware verification failures by impact | `Python` · `SystemVerilog` · `Verilog` |
+| [`AstroG`](https://github.com/NirmitSingh-main/AstroG) | Collaborative (Fork) | Web-backed space and orbital tracking interface (`AstroGuard`) with FastAPI and OpenCV support | `Python` · `FastAPI` · `OpenCV` · `JavaScript` |
+| [`Project-ExoVision`](https://github.com/NirmitSingh-main/Project-ExoVision) | Early-Stage Research Framework *(Initialized)* | Planned hybrid classical CNN/LSTM + PennyLane/Qiskit QNN pipeline for NASA Kepler exoplanet transit light curves | `Python` · `PyTorch` · `PennyLane` · `Qiskit` |
+| [`reltrans`](https://github.com/NirmitSingh-main/reltrans) · [`meshery`](https://github.com/NirmitSingh-main/meshery) | Explored Open-Source Forks | Studying Fortran/Python X-ray reverberation black hole modeling (`reltrans`) and CNCF cloud-native architecture (`meshery`) | `Fortran` · `Go` · `TypeScript` · `Python` |
 
 ---
 
