@@ -15,20 +15,9 @@
 <!-- SECTION 01: PROFILE -->
 <img src="assets/sections/about.svg" width="100%" alt="Section 01: Profile — B.Tech CSE, VIT-AP University" />
 
-<table>
-<tr>
-<td width="22%" align="center" valign="middle">
-  <a href="https://github.com/NirmitSingh-main">
-    <img src="https://avatars.githubusercontent.com/u/229003896?v=4&s=240" width="142" alt="Nirmit Singh — GitHub Profile Avatar" />
-  </a>
-  <br/>
-  <sub><b>@NirmitSingh-main</b><br/>VIT-AP University</sub>
-</td>
-<td width="78%" valign="middle">
+<div align="center">
   <img src="assets/about-panel.svg" width="100%" alt="About Nirmit Singh: B.Tech CSE at VIT-AP University interested in AI/ML, Quantum Computing, Physics, and HPC" />
-</td>
-</tr>
-</table>
+</div>
 
 <br/>
 

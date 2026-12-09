@@ -1,49 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 224" width="680" height="224" role="img" aria-label="Research Profile Dossier: Nirmit Singh, B.Tech CSE at VIT-AP University">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218" width="900" height="218" role="img" aria-label="Profile Overview: Nirmit Singh, B.Tech CSE at VIT-AP University">
   <defs>
     <linearGradient id="abBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#05070D"/>
       <stop offset="100%" stop-color="#0A0F1A"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="678" height="222" rx="12" fill="url(#abBg)" stroke="#1A2230" stroke-width="1.2"/>
-  <g></g>
+  <rect x="1" y="1" width="898" height="216" rx="12" fill="url(#abBg)" stroke="#1A2230" stroke-width="1.2"/>
+  <g><circle cx="325.7" cy="203.9" r="0.55" fill="#CBD5E1" fill-opacity="0.34"/></g>
   
   <path d="M 8 18 L 8 8 L 18 8" fill="none" stroke="#F5B95E" stroke-width="1.2" stroke-opacity="0.72"/>
-  <path d="M 662 8 L 672 8 L 672 18" fill="none" stroke="#7DD3FC" stroke-width="1.2" stroke-opacity="0.72"/>
-  <path d="M 8 206 L 8 216 L 18 216" fill="none" stroke="#7DD3FC" stroke-width="1.2" stroke-opacity="0.55"/>
-  <path d="M 662 216 L 672 216 L 672 206" fill="none" stroke="#F5B95E" stroke-width="1.2" stroke-opacity="0.55"/>
+  <path d="M 882 8 L 892 8 L 892 18" fill="none" stroke="#7DD3FC" stroke-width="1.2" stroke-opacity="0.72"/>
+  <path d="M 8 200 L 8 210 L 18 210" fill="none" stroke="#7DD3FC" stroke-width="1.2" stroke-opacity="0.55"/>
+  <path d="M 882 210 L 892 210 L 892 200" fill="none" stroke="#F5B95E" stroke-width="1.2" stroke-opacity="0.55"/>
 
-  <text x="22" y="28" fill="#F5B95E" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PROFILE  //  ABOUT ME</text>
-  <text x="658" y="28" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="10">@NirmitSingh-main</text>
-  <line x1="20" y1="38" x2="660" y2="38" stroke="#1A2230" stroke-width="1"/>
+  <text x="24" y="28" fill="#F5B95E" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PROFILE  //  ABOUT ME</text>
+  <text x="876" y="28" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="10">@NirmitSingh-main</text>
+  <line x1="22" y1="38" x2="878" y2="38" stroke="#1A2230" stroke-width="1"/>
 
-  <text x="22" y="62" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600">
-    B.Tech CSE @ VIT-AP University (2024&#x2013;2028)  ·  AI/ML Lead, SEDS VIT-AP
+  <text x="24" y="62" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600">
+    B.Tech Computer Science Engineering @ VIT-AP University (2024&#x2013;2028)  ·  AI/ML Lead, SEDS VIT-AP
   </text>
-  <text x="22" y="84" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.2">
-    Undergraduate focused on AI-driven scientific discovery, quantum machine learning,
+  <text x="24" y="84" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">
+    Third-year undergraduate focused on AI-driven scientific discovery, quantum machine learning, physics-informed
   </text>
-  <text x="22" y="101" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.2">
-    physics-informed modeling, and scalable computation &#x2014; Lucknow / Amravati, IN.
+  <text x="24" y="101" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">
+    modeling, and scalable computation &#x2014; turning theoretical concepts into reproducible open-source systems.
   </text>
 
-  <g transform="translate(22, 120)">
-    <rect x="0" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="12" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">EDUCATION</text>
-    <text x="12" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">B.Tech CSE · VIT-AP</text>
-    <text x="12" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">CGPA: 8.73 / 10.0</text>
-    <text x="12" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">DL · ML · CV · NLP</text>
+  <g transform="translate(20, 118)">
+    <rect x="0" y="0" width="276" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
+    <text x="14" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">EDUCATION</text>
+    <text x="14" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">B.Tech CSE · VIT-AP University</text>
+    <text x="14" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">CGPA: 8.73 / 10.0  ·  Lucknow / AP</text>
+    <text x="14" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">Coursework: DL · ML · CV · NLP</text>
 
-    <rect x="216" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="228" y="20" fill="#F5B95E" font-family="Consolas, monospace" font-size="10" font-weight="700">LEADERSHIP &amp; FOCUS</text>
-    <text x="228" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">AI/ML Lead · SEDS VIT-AP</text>
-    <text x="228" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Quantum ML &amp; Scientific AI</text>
-    <text x="228" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">XENON-QAI · SYNAPS · CONFLUX</text>
+    <rect x="292" y="0" width="276" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
+    <text x="306" y="20" fill="#F5B95E" font-family="Consolas, monospace" font-size="10" font-weight="700">LEADERSHIP &amp; FOCUS</text>
+    <text x="306" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">AI/ML Lead · SEDS VIT-AP</text>
+    <text x="306" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Quantum ML &amp; Scientific Computing</text>
+    <text x="306" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">XENON-QAI · SYNAPS · CONFLUX-</text>
 
-    <rect x="432" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="444" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">RECOGNITION</text>
-    <text x="444" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">2nd · AP SpaceTech Ideathon</text>
-    <text x="444" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">SIH Internal Round (Lead)</text>
-    <text x="444" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">ISRO · AWS · IBM SkillsBuild</text>
+    <rect x="584" y="0" width="276" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
+    <text x="598" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">RECOGNITION &amp; CERTS</text>
+    <text x="598" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">2nd · AP SpaceTech Summit Ideathon</text>
+    <text x="598" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">SIH Internal Round (Team Lead)</text>
+    <text x="598" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">ISRO · AWS Cloud · IBM SkillsBuild</text>
   </g>
 </svg>
