@@ -1,22 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 226" width="440" height="226" role="img" aria-label="Telemetry Panel 1: 12-Month Contribution Activity Pulse — 350 contributions across 101 active days">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 226" width="440" height="226" role="img" aria-label="Telemetry Panel 1: 12-Month Radar Activity Profile — 350 contributions across 101 active days">
   <defs>
     <linearGradient id="pbg_501" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060A17"/>
-      <stop offset="100%" stop-color="#0B1224"/>
+      <stop offset="0%" stop-color="#05070C"/>
+      <stop offset="100%" stop-color="#090E18"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="438" height="224" rx="12" fill="url(#pbg_501)" stroke="#1E293B" stroke-width="1.3"/>
-  <g><circle cx="122.3" cy="212.9" r="1.2" fill="#C4B5FD" fill-opacity="0.41"/></g>
-  <rect x="1" y="12" width="3.5" height="28" rx="1.75" fill="#22D3EE"/>
-  <text x="18" y="25" fill="#22D3EE" font-family="Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">TELEMETRY 01 // COMMIT SIGNAL</text>
-  <text x="18" y="42" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700">12-Month Contribution Pulse</text>
-  <line x1="18" y1="51" x2="422" y2="51" stroke="#1E293B" stroke-width="1"/>
-  <text x="422" y="42" text-anchor="end" fill="#67E8F9" font-family="Consolas, monospace" font-size="11" font-weight="700">350 TOTAL · 101 DAYS</text>
-  <line x1="24" y1="162" x2="418" y2="162" stroke="#1E293B" stroke-width="1"/>
-  <line x1="24" y1="121" x2="418" y2="121" stroke="#1E293B" stroke-width="0.7" stroke-dasharray="3 4"/>
-  <line x1="24" y1="80"  x2="418" y2="80"  stroke="#1E293B" stroke-width="0.7" stroke-dasharray="3 4"/>
-  <rect x="28" y="159.5" width="16" height="2.5" rx="3" fill="#1E293B" fill-opacity="0.82"/><text x="36" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">D25</text><rect x="59" y="146.1" width="16" height="15.9" rx="3" fill="#38BDF8" fill-opacity="0.82"/><text x="67" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">J</text><rect x="90" y="146.9" width="16" height="15.1" rx="3" fill="#38BDF8" fill-opacity="0.82"/><text x="98" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">F</text><rect x="121" y="138.9" width="16" height="23.1" rx="3" fill="#38BDF8" fill-opacity="0.82"/><text x="129" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">M</text><rect x="152" y="145.3" width="16" height="16.7" rx="3" fill="#38BDF8" fill-opacity="0.82"/><text x="160" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">A</text><rect x="183" y="158.8" width="16" height="3.2" rx="3" fill="#38BDF8" fill-opacity="0.82"/><text x="191" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">M</text><rect x="214" y="159.5" width="16" height="2.5" rx="3" fill="#1E293B" fill-opacity="0.82"/><text x="222" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">J</text><rect x="245" y="156.4" width="16" height="5.6" rx="3" fill="#38BDF8" fill-opacity="0.82"/><text x="253" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">J</text><rect x="276" y="99.1" width="16" height="62.9" rx="3" fill="#22D3EE" fill-opacity="0.82"/><text x="284" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">A</text><rect x="307" y="80.0" width="16" height="82.0" rx="3" fill="#22D3EE" fill-opacity="0.82"/><text x="315" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">S</text><rect x="338" y="144.5" width="16" height="17.5" rx="3" fill="#38BDF8" fill-opacity="0.82"/><text x="346" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">O</text><rect x="369" y="128.6" width="16" height="33.4" rx="3" fill="#A78BFA" fill-opacity="0.82"/><text x="377" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">N</text><rect x="400" y="158.8" width="16" height="3.2" rx="3" fill="#38BDF8" fill-opacity="0.82"/><text x="408" y="177" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9">D26</text>
-  <polyline points="36,159.5 67,146.1 98,146.9 129,138.9 160,145.3 191,158.8 222,159.5 253,156.4 284,99.1 315,80.0 346,144.5 377,128.6 408,158.8" fill="none" stroke="#E0F2FE" stroke-width="1.3" stroke-opacity="0.75"/>
-  <text x="315" y="68" text-anchor="middle" fill="#67E8F9" font-family="Consolas, monospace" font-size="9.5" font-weight="700">PEAK 103 (SEP)</text>
-  <text x="20" y="206" fill="#64748B" font-family="Consolas, monospace" font-size="9">WINDOW: DEC 2025 &#x2013; DEC 2026  ·  SOURCE: GITHUB PUBLIC GRAPH</text>
+  <rect x="1" y="1" width="438" height="224" rx="12" fill="url(#pbg_501)" stroke="#1A2230" stroke-width="1.3"/>
+  <g><circle cx="122.3" cy="212.9" r="1.15" fill="#BAE6FD" fill-opacity="0.37"/></g>
+  <rect x="1" y="12" width="3.5" height="28" rx="1.75" fill="#7DD3FC"/>
+  <path d="M 421 9 L 431 9 L 431 19" fill="none" stroke="#7DD3FC" stroke-width="1.1" stroke-opacity="0.6"/>
+  <text x="18" y="25" fill="#7DD3FC" font-family="Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">TELEMETRY 01 // ORBITAL RADAR</text>
+  <text x="18" y="42" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700">Contribution Telemetry</text>
+  <line x1="18" y1="51" x2="422" y2="51" stroke="#1A2230" stroke-width="1"/>
+  <text x="422" y="42" text-anchor="end" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">JAN &#x2013; DEC 2026</text>
+  <circle cx="104" cy="130" r="18.5" fill="none" stroke="#1E293B" stroke-width="0.8"/><circle cx="104" cy="130" r="37.0" fill="none" stroke="#1E293B" stroke-width="0.8"/><circle cx="104" cy="130" r="56.0" fill="none" stroke="#1E293B" stroke-width="0.8"/>
+  <line x1="104" y1="130" x2="104.0" y2="74.0" stroke="#1E293B" stroke-width="0.7"/><text x="104.0" y="64.0" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">JAN</text><line x1="104" y1="130" x2="132.0" y2="81.5" stroke="#1E293B" stroke-width="0.7"/><text x="138.5" y="73.2" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">FEB</text><line x1="104" y1="130" x2="152.5" y2="102.0" stroke="#1E293B" stroke-width="0.7"/><text x="163.8" y="98.5" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">MAR</text><line x1="104" y1="130" x2="160.0" y2="130.0" stroke="#1E293B" stroke-width="0.7"/><text x="173.0" y="133.0" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">APR</text><line x1="104" y1="130" x2="152.5" y2="158.0" stroke="#1E293B" stroke-width="0.7"/><text x="163.8" y="167.5" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">MAY</text><line x1="104" y1="130" x2="132.0" y2="178.5" stroke="#1E293B" stroke-width="0.7"/><text x="138.5" y="192.8" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">JUN</text><line x1="104" y1="130" x2="104.0" y2="186.0" stroke="#1E293B" stroke-width="0.7"/><text x="104.0" y="202.0" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">JUL</text><line x1="104" y1="130" x2="76.0" y2="178.5" stroke="#1E293B" stroke-width="0.7"/><text x="69.5" y="192.8" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">AUG</text><line x1="104" y1="130" x2="55.5" y2="158.0" stroke="#1E293B" stroke-width="0.7"/><text x="44.2" y="167.5" text-anchor="middle" fill="#F5B95E" font-family="Consolas, monospace" font-size="7.5">SEP</text><line x1="104" y1="130" x2="48.0" y2="130.0" stroke="#1E293B" stroke-width="0.7"/><text x="35.0" y="133.0" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">OCT</text><line x1="104" y1="130" x2="55.5" y2="102.0" stroke="#1E293B" stroke-width="0.7"/><text x="44.2" y="98.5" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">NOV</text><line x1="104" y1="130" x2="76.0" y2="81.5" stroke="#1E293B" stroke-width="0.7"/><text x="69.5" y="73.2" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="7.5">DEC</text>
+  <polygon points="104.0,119.1 109.2,121.1 117.7,122.1 115.4,130.0 109.2,133.0 106.0,133.5 104.0,136.0 82.5,167.2 55.5,158.0 92.0,130.0 84.2,118.6 101.0,124.8" fill="#7DD3FC" fill-opacity="0.16" stroke="#7DD3FC" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="82.5" cy="167.2" r="2.6" fill="#F5B95E"/><circle cx="55.5" cy="158.0" r="2.6" fill="#F5B95E"/><circle cx="84.2" cy="118.6" r="2.6" fill="#F5B95E"/>
+  
+  <g>
+    <path d="M 206 74 L 206 68 L 212 68" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 302 68 L 308 68 L 308 74" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 206 116 L 206 122 L 212 122" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 302 122 L 308 122 L 308 116" fill="none" stroke="#334155" stroke-width="1"/>
+    <text x="215" y="82" fill="#64748B" font-family="Consolas, monospace" font-size="8">DISTANCE</text>
+    <text x="215" y="102" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">350</text>
+    <text x="215" y="114" fill="#94A3B8" font-family="Consolas, monospace" font-size="8">CONTRIBS · 12 MO</text>
+  </g>
+  <g>
+    <path d="M 318 74 L 318 68 L 324 68" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 414 68 L 420 68 L 420 74" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 318 116 L 318 122 L 324 122" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 414 122 L 420 122 L 420 116" fill="none" stroke="#334155" stroke-width="1"/>
+    <text x="327" y="82" fill="#64748B" font-family="Consolas, monospace" font-size="8">TIME IN ORBIT</text>
+    <text x="327" y="102" fill="#7DD3FC" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">101</text>
+    <text x="327" y="114" fill="#94A3B8" font-family="Consolas, monospace" font-size="8">ACTIVE DAYS</text>
+  </g>
+  <g>
+    <path d="M 206 138 L 206 132 L 212 132" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 302 132 L 308 132 L 308 138" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 206 180 L 206 186 L 212 186" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 302 186 L 308 186 L 308 180" fill="none" stroke="#334155" stroke-width="1"/>
+    <text x="215" y="146" fill="#64748B" font-family="Consolas, monospace" font-size="8">PEAK BURN</text>
+    <text x="215" y="166" fill="#F5B95E" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">103</text>
+    <text x="215" y="178" fill="#94A3B8" font-family="Consolas, monospace" font-size="8">SEP 2026</text>
+  </g>
+  <g>
+    <path d="M 318 138 L 318 132 L 324 132" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 414 132 L 420 132 L 420 138" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 318 180 L 318 186 L 324 186" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M 414 186 L 420 186 L 420 180" fill="none" stroke="#334155" stroke-width="1"/>
+    <text x="327" y="146" fill="#64748B" font-family="Consolas, monospace" font-size="8">AUG–SEP</text>
+    <text x="327" y="166" fill="#BAE6FD" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">182</text>
+    <text x="327" y="178" fill="#94A3B8" font-family="Consolas, monospace" font-size="8">52% OF YEAR</text>
+  </g>
+  <text x="20" y="208" fill="#64748B" font-family="Consolas, monospace" font-size="8.5">SOURCE: GITHUB PUBLIC CONTRIBUTIONS · DEC 2025 (0) + 2026 (350)</text>
 </svg>
