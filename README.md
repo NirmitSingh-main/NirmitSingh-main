@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/NirmitSingh-main">
-  <img src="assets/header.svg" width="100%" alt="Nirmit Singh — Cosmic Research Identity: AI/ML, Quantum Computing, Scientific Computing, and HPC" />
+  <img src="assets/header.svg" width="100%" alt="Nirmit Singh — AI/ML, Quantum Computing, Scientific Computing, and HPC" />
 </a>
 
 <br/><br/>
@@ -12,8 +12,8 @@
 
 <br/>
 
-<!-- SECTION 01: RESEARCH PROFILE -->
-<img src="assets/sections/about.svg" width="100%" alt="Section 01: Research Profile — Academic and Lab Identity" />
+<!-- SECTION 01: PROFILE -->
+<img src="assets/sections/about.svg" width="100%" alt="Section 01: Profile — B.Tech CSE, VIT-AP University" />
 
 <table>
 <tr>
@@ -25,15 +25,15 @@
   <sub><b>@NirmitSingh-main</b><br/>VIT-AP University</sub>
 </td>
 <td width="78%" valign="middle">
-  <img src="assets/about-panel.svg" width="100%" alt="Research Profile Dossier: B.Tech CSE at VIT-AP University focused on AI/ML, Quantum Computing, Scientific Computing, and HPC" />
+  <img src="assets/about-panel.svg" width="100%" alt="About Nirmit Singh: B.Tech CSE at VIT-AP University interested in AI/ML, Quantum Computing, Physics, and HPC" />
 </td>
 </tr>
 </table>
 
 <br/>
 
-<!-- SECTION 02: RESEARCH DOMAINS -->
-<img src="assets/sections/domains.svg" width="100%" alt="Section 02: Research Domains — Four Core Disciplines" />
+<!-- SECTION 02: FOCUS AREAS -->
+<img src="assets/sections/domains.svg" width="100%" alt="Section 02: Focus Areas — AI, Quantum, Physics, and HPC" />
 
 <table>
 <tr>
@@ -56,8 +56,8 @@
 
 <br/>
 
-<!-- SECTION 03: FEATURED ENGINEERING & RESEARCH WORK -->
-<img src="assets/sections/projects.svg" width="100%" alt="Section 03: Engineering and Research Work — Verified Repositories" />
+<!-- SECTION 03: FEATURED PROJECTS -->
+<img src="assets/sections/projects.svg" width="100%" alt="Section 03: Featured Projects — Top Repositories" />
 
 <table>
 <tr>
@@ -68,7 +68,7 @@
   <h4><a href="https://github.com/NirmitSingh-main/SYNAPS">SYNAPS</a> &middot; <sub>Signal Intelligence &amp; DSP</sub></h4>
   <p>Automated end-to-end analysis of RF <code>.IQ</code> and acoustic <code>.WAV</code> captures with DSP parameter extraction, PyTorch inference, fusion modules, FastAPI services, and a TypeScript UI.</p>
   <p><b>Stack:</b> <code>Python</code> &middot; <code>PyTorch (CUDA)</code> &middot; <code>SciPy</code> &middot; <code>NumPy</code> &middot; <code>FastAPI</code> &middot; <code>TypeScript</code> &middot; <code>PLpgSQL</code></p>
-  <p><a href="https://github.com/NirmitSingh-main/SYNAPS">Inspect Repository &rarr;</a> &nbsp;<sub>(4 forks)</sub></p>
+  <p><a href="https://github.com/NirmitSingh-main/SYNAPS">github.com/NirmitSingh-main/SYNAPS &rarr;</a> &nbsp;<sub>(4 forks)</sub></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/NirmitSingh-main/CONFLUX-">
@@ -77,27 +77,27 @@
   <h4><a href="https://github.com/NirmitSingh-main/CONFLUX-">CONFLUX-</a> &middot; <sub>Multimodal Space Mission AI</sub></h4>
   <p>Fuses five sensing modalities—spacecraft telemetry (Isolation Forest), infrared imagery (OpenCV), wavefront signals (<code>PyWavelets</code>), orbital conjunction geometry, and space weather—with a mission RAG pipeline and React 3D globe console.</p>
   <p><b>Stack:</b> <code>Python</code> &middot; <code>TypeScript</code> &middot; <code>FastAPI</code> &middot; <code>scikit-learn</code> &middot; <code>PyWavelets</code> &middot; <code>OpenCV</code> &middot; <code>React</code></p>
-  <p><a href="https://github.com/NirmitSingh-main/CONFLUX-">Inspect Repository &rarr;</a> &nbsp;<sub>(Built with IBM Bob)</sub></p>
+  <p><a href="https://github.com/NirmitSingh-main/CONFLUX-">github.com/NirmitSingh-main/CONFLUX- &rarr;</a> &nbsp;<sub>(Built with IBM Bob)</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/NirmitSingh-main/audio-deepfake-detection">
-    <img src="assets/projects/deepfake.svg" width="100%" alt="audio-deepfake-detection — MFCC Spoofing Classifier on ASVspoof 2019 LA" />
+  <a href="https://github.com/NirmitSingh-main/IQOO-hackathon">
+    <img src="assets/projects/iqoo.svg" width="100%" alt="IQOO-hackathon — iQOO Wellness AI Engine for Android 15" />
   </a>
-  <h4><a href="https://github.com/NirmitSingh-main/audio-deepfake-detection">audio-deepfake-detection</a> &middot; <sub>Acoustic Forensics</sub></h4>
-  <p>Extracts MFCC features via <code>librosa</code> on the <b>ASVspoof 2019 LA</b> benchmark to distinguish bonafide vs. spoofed speech across SVM, Random Forest, Gradient Boosting, XGBoost, and ANN models behind a FastAPI interface.</p>
-  <p><b>Stack:</b> <code>Python</code> &middot; <code>Librosa</code> &middot; <code>scikit-learn</code> &middot; <code>NumPy</code> &middot; <code>Pandas</code> &middot; <code>FastAPI</code></p>
-  <p><a href="https://github.com/NirmitSingh-main/audio-deepfake-detection">Inspect Repository &rarr;</a> &nbsp;<sub>(1 star)</sub></p>
+  <h4><a href="https://github.com/NirmitSingh-main/IQOO-hackathon">IQOO-hackathon</a> &middot; <sub>On-Device Camera AI</sub></h4>
+  <p>Android 15 (Kotlin + CameraX) perception engine running 100% on-device with TensorFlow Lite and ONNX models for food nutrition recognition, Room/SQLite portion retrieval, and 5-exercise geometric pose correction.</p>
+  <p><b>Stack:</b> <code>Kotlin</code> &middot; <code>Android 15</code> &middot; <code>CameraX</code> &middot; <code>TensorFlow Lite</code> &middot; <code>ONNX</code> &middot; <code>Room SQLite</code></p>
+  <p><a href="https://github.com/NirmitSingh-main/IQOO-hackathon">github.com/NirmitSingh-main/IQOO-hackathon &rarr;</a></p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/NirmitSingh-main/ai-renewable-grid">
-    <img src="assets/projects/grid.svg" width="100%" alt="ai-renewable-grid — Smart City Solar Energy Control System" />
+  <a href="https://github.com/NirmitSingh-main/AstroG">
+    <img src="assets/projects/astrog.svg" width="100%" alt="AstroG — AstroGuard Near-Earth Asteroid and Detection Tracker" />
   </a>
-  <h4><a href="https://github.com/NirmitSingh-main/ai-renewable-grid">ai-renewable-grid</a> &middot; <sub>Smart Grid Digital Twin</sub></h4>
-  <p>Smart city solar energy control system predicting solar generation via <code>RandomForestRegressor</code> (<code>POST /predict-solar</code>), simulating demand, optimizing renewable dispatch, and rendering live Chart.js telemetry.</p>
-  <p><b>Stack:</b> <code>Python</code> &middot; <code>scikit-learn</code> &middot; <code>FastAPI</code> &middot; <code>Uvicorn</code> &middot; <code>JavaScript</code> &middot; <code>Chart.js</code></p>
-  <p><a href="https://github.com/NirmitSingh-main/ai-renewable-grid">Inspect Repository &rarr;</a> &nbsp;<sub>(2 forks · Hackathon)</sub></p>
+  <h4><a href="https://github.com/NirmitSingh-main/AstroG">AstroG</a> &middot; <sub>AstroGuard Space Tracker</sub></h4>
+  <p>FastAPI + OpenCV web application serving cached NASA asteroid feeds (<code>/asteroids</code>), detection routing, and an interactive space object tracker interface.</p>
+  <p><b>Stack:</b> <code>Python</code> &middot; <code>FastAPI</code> &middot; <code>Uvicorn</code> &middot; <code>OpenCV</code> &middot; <code>NumPy</code> &middot; <code>JavaScript</code></p>
+  <p><a href="https://github.com/NirmitSingh-main/AstroG">github.com/NirmitSingh-main/AstroG &rarr;</a></p>
 </td>
 </tr>
 </table>
@@ -106,19 +106,24 @@
 
 <table>
 <tr>
-<th align="left">Collaborative &amp; Early-Stage Repositories</th>
+<th align="left">More Projects &amp; Research</th>
 <th align="left">Domain &amp; Status</th>
 <th align="left">Core Technologies</th>
+</tr>
+<tr>
+<td><a href="https://github.com/NirmitSingh-main/audio-deepfake-detection"><b>audio-deepfake-detection</b></a></td>
+<td>MFCC acoustic spoofing classifier on ASVspoof 2019 LA <sub>(1 star)</sub></td>
+<td><code>Python</code> &middot; <code>Librosa</code> &middot; <code>scikit-learn</code> &middot; <code>FastAPI</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/NirmitSingh-main/ai-renewable-grid"><b>ai-renewable-grid</b></a></td>
+<td>Smart city solar forecasting &amp; dispatch digital twin <sub>(2 forks)</sub></td>
+<td><code>Python</code> &middot; <code>scikit-learn</code> &middot; <code>FastAPI</code> &middot; <code>Chart.js</code></td>
 </tr>
 <tr>
 <td><a href="https://github.com/NirmitSingh-main/SmartVeriRank"><b>SmartVeriRank</b></a></td>
 <td>AI-assisted RTL simulation log parser &amp; failure prioritization <sub>(Collaborative fork)</sub></td>
 <td><code>Python</code> &middot; <code>SystemVerilog</code> &middot; <code>Verilog</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/NirmitSingh-main/AstroG"><b>AstroG</b></a></td>
-<td>FastAPI + OpenCV web-backed orbital &amp; space tracking tool <sub>(Collaborative fork)</sub></td>
-<td><code>Python</code> &middot; <code>FastAPI</code> &middot; <code>OpenCV</code> &middot; <code>JavaScript</code></td>
 </tr>
 <tr>
 <td><a href="https://github.com/NirmitSingh-main/Project-ExoVision"><b>Project-ExoVision</b></a></td>
@@ -134,22 +139,22 @@
 
 <br/>
 
-<!-- SECTION 04: CAPABILITY MATRIX -->
-<img src="assets/sections/tech.svg" width="100%" alt="Section 04: Capability Matrix — Tools and Compute Stack" />
+<!-- SECTION 04: TECH STACK -->
+<img src="assets/sections/tech.svg" width="100%" alt="Section 04: Tech Stack — Tools and Frameworks" />
 
 <div align="center">
-  <img src="assets/tech-matrix.svg" width="100%" alt="Technical Capability Matrix across Languages, ML and Vision, Scientific and DSP, Quantum Computing, Backend and UI, and Systems and HPC" />
+  <img src="assets/tech-matrix.svg" width="100%" alt="Tech Stack Matrix across Languages, ML and Vision, Scientific and DSP, Quantum Computing, Backend and UI, and Systems and HPC" />
 </div>
 
 <br/>
 
-<!-- SECTION 05: GITHUB TELEMETRY DASHBOARD -->
-<img src="assets/sections/telemetry.svg" width="100%" alt="Section 05: GitHub Telemetry Dashboard — Verified Snapshot" />
+<!-- SECTION 05: GITHUB ACTIVITY -->
+<img src="assets/sections/telemetry.svg" width="100%" alt="Section 05: GitHub Activity — Verified Snapshot" />
 
 <table>
 <tr>
 <td width="50%" valign="top">
-  <img src="assets/telemetry/contribution-pulse.svg" width="100%" alt="Contribution Pulse: 350 contributions across 101 active days from Dec 2025 to Dec 2026" />
+  <img src="assets/telemetry/contribution-pulse.svg" width="100%" alt="Contribution Radar: 350 contributions across 101 active days in 2026" />
 </td>
 <td width="50%" valign="top">
   <img src="assets/telemetry/language-spectrum.svg" width="100%" alt="Language Distribution: Python 57.6%, TypeScript 34.5%, Web 7.4%, SQL and Notebooks 0.5%" />
@@ -157,7 +162,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <img src="assets/telemetry/repo-highlights.svg" width="100%" alt="Repository Highlights across 19 public repositories" />
+  <img src="assets/telemetry/repo-highlights.svg" width="100%" alt="Repository Highlights across SYNAPS, CONFLUX-, IQOO-hackathon, and AstroG" />
 </td>
 <td width="50%" valign="top">
   <img src="assets/telemetry/activity-calendar.svg" width="100%" alt="53-week GitHub Contribution Calendar heatmap generated from verified activity data" />
@@ -165,21 +170,10 @@
 </tr>
 </table>
 
-<div align="center">
-  <sub>All telemetry panels are generated locally from verified public GitHub data (snapshot: Dec 2026) with zero external stats services. Live daily activity appears on GitHub's native contribution graph below.</sub>
-</div>
-
 <br/>
 
-<!-- SECTION 06: CONTACT -->
-<img src="assets/sections/contact.svg" width="100%" alt="Section 06: Communications — Connect and Collaborate" />
-
 <div align="center">
-  <img src="assets/contact-panel.svg" width="100%" alt="Nirmit Singh — Open to research and engineering collaboration" />
-  <br/><br/>
-  <a href="https://github.com/NirmitSingh-main"><b>GitHub (@NirmitSingh-main)</b></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/nirmitsingh25"><b>LinkedIn (/in/nirmitsingh25)</b></a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:singhnirmit25@gmail.com"><b>singhnirmit25@gmail.com</b></a>
+
+**[GitHub (@NirmitSingh-main)](https://github.com/NirmitSingh-main)** &nbsp;&middot;&nbsp; **[LinkedIn (/in/nirmitsingh25)](https://www.linkedin.com/in/nirmitsingh25)** &nbsp;&middot;&nbsp; **[singhnirmit25@gmail.com](mailto:singhnirmit25@gmail.com)**
+
 </div>
