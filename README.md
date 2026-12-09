@@ -1,16 +1,10 @@
 <div align="center">
-
-<a href="https://github.com/NirmitSingh-main">
-  <img src="assets/header.svg" width="100%" alt="Nirmit Singh — AI/ML, Quantum Computing, Scientific Computing, and HPC" />
-</a>
-
-<p align="center">
-  <a href="https://github.com/NirmitSingh-main">github.com/NirmitSingh-main</a> &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/nirmitsingh25">linkedin.com/in/nirmitsingh25</a> &nbsp;&middot;&nbsp;
-  <a href="mailto:singhnirmit25@gmail.com">singhnirmit25@gmail.com</a>
-</p>
-
+  <a href="https://github.com/NirmitSingh-main">
+    <img src="assets/header.svg" width="100%" alt="Nirmit Singh — AI/ML, Quantum Computing, Scientific Computing, and HPC" />
+  </a>
 </div>
+
+<br/>
 
 <!-- SECTION 01: PROFILE -->
 <img src="assets/sections/about.svg" width="100%" alt="Section 01: Profile — B.Tech CSE, VIT-AP University" />
