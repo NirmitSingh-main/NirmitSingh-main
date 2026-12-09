@@ -30,15 +30,15 @@
 
     <rect y="66" width="404" height="27" rx="5" fill="#070B12" stroke="#1A2230"/>
     <circle cx="14" cy="79.5" r="3.2" fill="#7DD3FC"/>
-    <text x="26" y="83.5" fill="#F8FAFC" font-size="10.5" font-weight="700">ai-renewable-grid</text>
-    <text x="144" y="83.5" fill="#94A3B8" font-size="9.5">Python / JS · Grid Twin</text>
-    <text x="392" y="83.5" text-anchor="end" fill="#BAE6FD" font-size="9.5">2 FORKS · SOLAR TWIN</text>
+    <text x="26" y="83.5" fill="#F8FAFC" font-size="10.5" font-weight="700">IQOO-hackathon</text>
+    <text x="144" y="83.5" fill="#94A3B8" font-size="9.5">Kotlin · On-Device AI</text>
+    <text x="392" y="83.5" text-anchor="end" fill="#BAE6FD" font-size="9.5">TFLITE · CAMERAX</text>
 
     <rect y="99" width="404" height="27" rx="5" fill="#070B12" stroke="#1A2230"/>
     <circle cx="14" cy="112.5" r="3.2" fill="#F5B95E"/>
-    <text x="26" y="116.5" fill="#F8FAFC" font-size="10.5" font-weight="700">audio-deepfake</text>
-    <text x="144" y="116.5" fill="#94A3B8" font-size="9.5">Python · MFCC Spoof ML</text>
-    <text x="392" y="116.5" text-anchor="end" fill="#FDE68A" font-size="9.5">1 STAR · ASVspoof 19</text>
+    <text x="26" y="116.5" fill="#F8FAFC" font-size="10.5" font-weight="700">AstroG</text>
+    <text x="144" y="116.5" fill="#94A3B8" font-size="9.5">FastAPI · OpenCV</text>
+    <text x="392" y="116.5" text-anchor="end" fill="#FDE68A" font-size="9.5">NASA ASTEROID UI</text>
   </g>
-  <text x="20" y="208" fill="#64748B" font-family="Consolas, monospace" font-size="8.5">+ COLLABORATIVE / EARLY-STAGE: SmartVeriRank · AstroG · Project-ExoVision</text>
+  <text x="20" y="208" fill="#64748B" font-family="Consolas, monospace" font-size="8.5">+ MORE: audio-deepfake · ai-renewable-grid · SmartVeriRank · ExoVision</text>
 </svg>

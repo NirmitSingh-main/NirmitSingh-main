@@ -13,37 +13,37 @@
   <path d="M 8 206 L 8 216 L 18 216" fill="none" stroke="#7DD3FC" stroke-width="1.2" stroke-opacity="0.55"/>
   <path d="M 662 216 L 672 216 L 672 206" fill="none" stroke="#F5B95E" stroke-width="1.2" stroke-opacity="0.55"/>
 
-  <text x="22" y="28" fill="#F5B95E" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">RESEARCHER DOSSIER  //  SYSTEM OVERVIEW</text>
-  <text x="658" y="28" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="10">ID: NIRMIT-CSE-01</text>
+  <text x="22" y="28" fill="#F5B95E" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PROFILE  //  ABOUT ME</text>
+  <text x="658" y="28" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="10">@NirmitSingh-main</text>
   <line x1="20" y1="38" x2="660" y2="38" stroke="#1A2230" stroke-width="1"/>
 
   <text x="22" y="62" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600">
     B.Tech Computer Science Engineering @ VIT-AP University
   </text>
   <text x="22" y="84" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.2">
-    Exploring the intersection of artificial intelligence, quantum computing, physics-informed
+    Interested in AI/ML, quantum computing, physics, and high-performance computing &#x2014;
   </text>
   <text x="22" y="101" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12.2">
-    modeling, and high-performance computing &#x2014; turning theoretical concepts into practical code.
+    understanding complex theory and building practical, open-source engineering systems.
   </text>
 
   <g transform="translate(22, 120)">
     <rect x="0" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="12" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">PRIMARY FOCUS</text>
+    <text x="12" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">INTERESTS</text>
     <text x="12" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">AI/ML &amp; Computer Vision</text>
-    <text x="12" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Quantum ML &amp; DSP</text>
+    <text x="12" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Quantum ML &amp; Physics</text>
     <text x="12" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">CUDA · PyTorch · Qiskit</text>
 
     <rect x="216" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="228" y="20" fill="#F5B95E" font-family="Consolas, monospace" font-size="10" font-weight="700">ENGINEERING STYLE</text>
-    <text x="228" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Research-to-Production</text>
-    <text x="228" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Modular APIs &amp; Simulation</text>
-    <text x="228" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">FastAPI · TypeScript · pytest</text>
+    <text x="228" y="20" fill="#F5B95E" font-family="Consolas, monospace" font-size="10" font-weight="700">WHAT I BUILD</text>
+    <text x="228" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Signal &amp; Vision Pipelines</text>
+    <text x="228" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Scientific Tools &amp; APIs</text>
+    <text x="228" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">FastAPI · TypeScript · Kotlin</text>
 
     <rect x="432" y="0" width="204" height="82" rx="8" fill="#070B12" stroke="#1A2230" stroke-width="1"/>
-    <text x="444" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">OPEN SOURCE &amp; BASE</text>
-    <text x="444" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">VIT-AP · Lucknow / AP, IN</text>
-    <text x="444" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">19 Public Repositories</text>
-    <text x="444" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">Active Builder &amp; Explorer</text>
+    <text x="444" y="20" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10" font-weight="700">EDUCATION &amp; BASE</text>
+    <text x="444" y="40" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">VIT-AP University</text>
+    <text x="444" y="57" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Lucknow / Amravati, IN</text>
+    <text x="444" y="73" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">19 Public Repositories</text>
   </g>
 </svg>
