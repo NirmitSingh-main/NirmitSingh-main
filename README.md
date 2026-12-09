@@ -1,27 +1,68 @@
 <div align="center">
 
-# Hi 👋 I'm Nirmit Singh
+<img src="assets/header.svg" width="100%" alt="Nirmit Singh — B.Tech CSE Student at VIT-AP University, focused on AI/ML, Quantum Computing, Signal Processing, and Scientific Systems" />
 
-### ⚛️ Quantum ML &nbsp;·&nbsp; 🤖 Machine Learning / Computer Vision &nbsp;·&nbsp; 🛰️ IoT / Embedded Systems
+<br/><br/>
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-NirmitSingh--main-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NirmitSingh-main)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nirmitsingh25-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nirmitsingh25)&nbsp;
-[![Gmail](https://img.shields.io/badge/Email-singhnirmit25-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhnirmit25@gmail.com)&nbsp;
-[![Location](https://img.shields.io/badge/Lucknow%2C_India-34A853?style=for-the-badge&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Lucknow,India)
+**[GitHub](https://github.com/NirmitSingh-main)** &nbsp;&middot;&nbsp; **[LinkedIn](https://www.linkedin.com/in/nirmitsingh25)** &nbsp;&middot;&nbsp; **[Email](mailto:singhnirmit25@gmail.com)** &nbsp;&middot;&nbsp; **VIT-AP University &middot; Lucknow / Amravati, India**
 
 </div>
 
 ---
 
-## 🙋 About Me
+## About
 
-- 🎓 B.Tech Computer Science @ VIT-AP University
-- 📍 Based in Lucknow, India
-- 💡 Passionate about **Machine Learning**, **Quantum Computing** and **Computer Vision**
-- 🔭 Currently exploring **Quantum ML**, **HPC** 
+<table>
+<tr>
+<td width="110" align="center" valign="middle">
+  <a href="https://github.com/NirmitSingh-main">
+    <img src="https://avatars.githubusercontent.com/u/229003896?v=4&s=180" width="88" alt="Nirmit Singh — GitHub Profile Avatar" />
+  </a>
+</td>
+<td valign="middle">
 
+I am a **B.Tech Computer Science Engineering** undergraduate at **VIT-AP University** working at the intersection of **artificial intelligence, quantum computing, physics-driven modeling, and high-performance computing**.
+
+I enjoy taking complex mathematical and theoretical ideas—spectral transforms, orbital mechanics, variational quantum circuits—and translating them into modular software pipelines, analytical tools, and open-source systems.
+
+- **Academic Focus:** B.Tech CSE @ VIT-AP University (`Lucknow` / `Amravati, India`)
+- **Engineering Approach:** Research-driven systems combining classical ML/DL, signal processing, and scientific computation
+- **Open Source:** Building reproducible pipelines and exploring community scientific & cloud-native codebases
+
+</td>
+</tr>
+</table>
+
+---
+
+## Focus Areas
+
+<div align="center">
+  <img src="assets/domains.svg" width="100%" alt="Core Focus Areas: AI and Machine Learning, Quantum Computing and QML, Scientific Computing, HPC and GPU Programming, Computer Vision, and Open Source Engineering" />
+</div>
+
+- **AI & Machine Learning:** Classical ML ensembles, anomaly detection, multimodal sensor fusion, and retrieval-augmented decision pipelines.
+- **Quantum Computing & QML:** Exploring parameterized quantum circuits and hybrid classical-quantum neural architectures with PennyLane and Qiskit.
+- **Scientific Computing & Physics:** Digital signal processing (`.IQ`/`.WAV`, MFCC, wavelets), orbital closest-approach modeling, and energy system digital twins.
+- **HPC & GPU Programming:** CUDA-backed PyTorch workflows, vectorized numerical pipelines, and compute-efficient scientific code.
+- **Computer Vision & Deep Learning:** Infrared thermal pattern analysis, optical aberration classification, and vision-based perception systems.
+- **Open Source Engineering:** Modular FastAPI/TypeScript architectures, automated testing (`pytest`), and studying domain-specific OSS ecosystems.
+
+---
+
+## Research & Technical Trajectory
+
+<div align="center">
+  <img src="assets/research-map.svg" width="100%" alt="Research and Engineering Trajectory: Implemented Systems, Prototypes and Collaboration, and Ongoing Research Interests" />
+</div>
+
+| Area | Current Status | Grounding / Exploration |
+| :--- | :--- | :--- |
+| **Digital Signal & Acoustic ML** | Implemented Systems | `.IQ` / `.WAV` signal extraction (`SYNAPS`) and MFCC deepfake detection (`audio-deepfake-detection`) |
+| **Physics-Informed & Multimodal AI** | Implemented System | Telemetry, IR, wavelet, and orbital conjunction fusion (`CONFLUX-`) |
+| **Energy & Grid Simulation** | Implemented Prototype | Solar forecasting & dispatch digital twin (`ai-renewable-grid`) |
+| **Quantum Machine Learning (QML)** | Early-Stage Framework | Hybrid CNN/LSTM + QNN exploration on Kepler light curves (`Project-ExoVision`, initialized) |
+| **GPU / CUDA & Scientific Compute** | Ongoing Exploration | CUDA PyTorch workflows in `SYNAPS`; studying Fortran/Python astrophysics code (`reltrans`) |
 
 ---
 
