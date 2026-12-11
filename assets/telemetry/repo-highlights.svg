@@ -20,13 +20,13 @@
     <circle cx="14" cy="13.5" r="3.2" fill="#7DD3FC"/>
     <text x="26" y="17.5" fill="#F8FAFC" font-size="10.5" font-weight="700">SYNAPS</text>
     <text x="144" y="17.5" fill="#94A3B8" font-size="9.5">Python / TS · DSP + AI</text>
-    <text x="392" y="17.5" text-anchor="end" fill="#7DD3FC" font-size="9.5">4 FORKS · 966 KB</text>
+    <text x="392" y="17.5" text-anchor="end" fill="#7DD3FC" font-size="9.5">4 FORKS · 917 MB</text>
 
     <rect y="33" width="404" height="27" rx="5" fill="#070B12" stroke="#1A2230"/>
     <circle cx="14" cy="46.5" r="3.2" fill="#F5B95E"/>
     <text x="26" y="50.5" fill="#F8FAFC" font-size="10.5" font-weight="700">CONFLUX-</text>
     <text x="144" y="50.5" fill="#94A3B8" font-size="9.5">TS / Python · Space AI</text>
-    <text x="392" y="50.5" text-anchor="end" fill="#FDE68A" font-size="9.5">5 MODALITIES · 541 KB</text>
+    <text x="392" y="50.5" text-anchor="end" fill="#FDE68A" font-size="9.5">5 MODALITIES · RAG</text>
 
     <rect y="66" width="404" height="27" rx="5" fill="#070B12" stroke="#1A2230"/>
     <circle cx="14" cy="79.5" r="3.2" fill="#7DD3FC"/>
@@ -37,8 +37,8 @@
     <rect y="99" width="404" height="27" rx="5" fill="#070B12" stroke="#1A2230"/>
     <circle cx="14" cy="112.5" r="3.2" fill="#F5B95E"/>
     <text x="26" y="116.5" fill="#F8FAFC" font-size="10.5" font-weight="700">AstroG</text>
-    <text x="144" y="116.5" fill="#94A3B8" font-size="9.5">FastAPI · OpenCV</text>
-    <text x="392" y="116.5" text-anchor="end" fill="#FDE68A" font-size="9.5">NASA ASTEROID UI</text>
+    <text x="144" y="116.5" fill="#94A3B8" font-size="9.5">HTML / OpenCV · NEO</text>
+    <text x="392" y="116.5" text-anchor="end" fill="#FDE68A" font-size="9.5">NASA NEO · CANVAS</text>
   </g>
-  <text x="20" y="208" fill="#64748B" font-family="Consolas, monospace" font-size="8.5">+ ONGOING RESEARCH: XENON-QAI · Project-ExoVision · audio-deepfake · grid</text>
+  <text x="20" y="208" fill="#64748B" font-family="Consolas, monospace" font-size="8.5">+ ONGOING RESEARCH: XENON-QAI · audio-deepfake · ai-renewable-grid</text>
 </svg>
